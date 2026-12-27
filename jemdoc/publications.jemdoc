@@ -6,7 +6,7 @@ See also [https://scholar.google.com/citations?hl=en&user=zs_h9Y4AAAAJ&view_op=l
 == Preprints
 . [publications/sd.pdf Bregman primal-dual methods for conic linear optimization via
 exact-penalty and self-dual formulations] \n
-*X. Jiang*, Justin Shao, and Lieven Vandenebrghe \n
+*X. Jiang*, Justin Shao, and Lieven Vandenberghe \n
 Preprint, 2026. \[[https://arxiv.org/abs/2611.21427 arXiv]\]
 . [publications/pdhg-sdp.pdf Local linear convergence of the primal-dual hybrid gradient method for semidefinite programming] \n
 *X. Jiang* \n
@@ -46,8 +46,11 @@ E. D. H. Nguyen, *X. Jiang*, B. Ying, and C. A. Uribe \n
 /Computational Optimization and Applications/, 2022. \[[https://link.springer.com/article/10.1007/s10589-021-00339-7 doi]\] \[[publications/sdp-bregman.pdf preprint]\]
 
 == Conference proceedings
+. [publications/dcats.pdf DCATS: A dual decentralized coordinate ascent algorithm for potentially disconnected time-varying graphs] \n
+N. Fang, B. Ying, and *X. Jiang* \n
+In /2026 American Control Conference (ACC)/, 2026.
 . [publications/molextract-neurips24.pdf Extracting training data from molecular pre-trained models] \n
-R. Huang, J. Xu, Z. Yang, X. Si, *X. Jiang*, H. Yuan, C. Wang, and Y. Yang. \n
+R. Huang, J. Xu, Z. Yang, X. Si, *X. Jiang*, H. Yuan, C. Wang, and Y. Yang \n
 In /Proceedings of the 38th Conference on Neural Information Processing Systems (NeurIPS)/, 2024.
 . [publications/gda-kdd24.pdf Can modifying data address graph domain adaptation?] \n
 R. Huang, J. Xu, *X. Jiang*, R. An, and Y. Yang \n
